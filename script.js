@@ -13,6 +13,6 @@ for (const [subject, url] of Object.entries(formLinks)) {
   link.target = "_blank";
   link.rel = "noopener noreferrer";
   link.removeAttribute("aria-disabled");
-  link.querySelector(".link-label").textContent = "Mulai kerjakan soal";
+  link.querySelector(".link-label").textContent = "Buka formulir tes";
 }
 
